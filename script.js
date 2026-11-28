@@ -1,4 +1,4 @@
-// Mendrah Homes: small site behaviours (no dependencies)
+// Mendrah Projects: small site behaviours (no dependencies)
 
 // Current year in the footer
 document.querySelectorAll("[data-year]").forEach(el => {

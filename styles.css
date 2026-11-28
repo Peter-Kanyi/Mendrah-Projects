@@ -1,5 +1,5 @@
 /* =====================================================================
-   MENDRAH HOMES
+   MENDRAH PROJECTS
    Design language shared with Nairobi Projects:
    ink + gold + cream, Playfair Display headings, DM Sans body.
    ===================================================================== */
@@ -455,40 +455,63 @@ h1,h2,h3{
 .property:hover .property-link::after{transform:translateX(4px)}
 
 /* =========================
-   TESTIMONIAL
+   OUR GROUP (company card)
 ========================= */
 
-.quote{
-  max-width:860px;
-  margin:auto;
-  text-align:center
+.company-card{
+  display:flex;
+  flex-direction:column;
+  background:var(--ink2);
+  border:1px solid rgba(255,255,255,.1);
+  border-top:3px solid var(--gold);
+  padding:42px;
+  transition:border-color .3s,transform .3s
 }
 
-.quote-mark{
-  font-family:"Playfair Display",serif;
-  font-size:110px;
-  line-height:.6;
-  color:var(--gold);
-  display:block;
-  margin-bottom:12px
-}
+.company-card:hover{border-color:var(--gold);transform:translateY(-3px)}
 
-.quote blockquote{
-  margin:0;
-  font-family:"Playfair Display",serif;
-  font-size:clamp(26px,3.4vw,40px);
-  line-height:1.3
-}
-
-.quote cite{
-  display:block;
-  margin-top:28px;
-  font-style:normal;
-  font-size:11px;
+.company-label{
+  font-size:10px;
   text-transform:uppercase;
-  letter-spacing:.18em;
-  color:var(--gold2)
+  letter-spacing:.15em;
+  color:var(--gold);
+  margin-bottom:14px
 }
+
+.company-card h3{font-size:clamp(32px,3.6vw,44px);line-height:1.05}
+
+.company-tagline{
+  margin:10px 0 26px;
+  color:#aaa;
+  font-style:italic
+}
+
+.company-card ul{
+  list-style:none;
+  margin:0 0 30px;
+  padding:0;
+  display:grid;
+  gap:12px
+}
+
+.company-card li{
+  position:relative;
+  padding-left:24px;
+  color:#e6e4df
+}
+
+.company-card li::before{
+  content:"✦";
+  position:absolute;
+  left:0;
+  color:var(--gold);
+  font-size:12px;
+  top:3px
+}
+
+.company-card .property-link{color:#fff}
+
+.company-card:hover .property-link::after{transform:translateX(4px)}
 
 /* =========================
    CONTACT
@@ -1066,7 +1089,8 @@ button:focus-visible,
   .form{padding:26px}
 
   .values,
-  .highlights{padding:28px}
+  .highlights,
+  .company-card{padding:28px}
 
   .embed iframe{height:320px}
 
@@ -1088,5 +1112,5 @@ button:focus-visible,
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .reveal,.lightbox.open{animation:none}
-  .property,.property img,.gallery-item img,.gallery-item figcaption{transition:none}
+  .property,.property img,.company-card,.gallery-item img,.gallery-item figcaption{transition:none}
 }
