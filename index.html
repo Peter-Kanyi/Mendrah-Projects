@@ -1,142 +1,308 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mendrah Homes</title>
-  <link rel="stylesheet" href="styles.css">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mendrah Homes | Modern Living, Minutes from Nairobi</title>
+  <meta name="description" content="Mendrah Homes builds modern maisonettes and bungalows 34 km from JKIA and 40 km from Nairobi CBD, with easy access via the Eastern Bypass.">
 
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
-    <div class="container">
-      <a class="navbar-brand" href="#">Mendrah Homes</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#properties">Properties</a></li>
-          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <header id="home" class="hero-section d-flex align-items-center justify-content-center text-white">
-    <div class="hero-content text-center">
-      <h1>Modern Living with Mendrah Homes</h1>
-      <p>Building your dream home with convenience, comfort, and care.</p>
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Mendrah Homes, home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-name">Mendrah <span>Homes</span></span>
+      </a>
+      <nav class="nav-links" id="site-nav" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#properties">Properties</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn small" href="#contact">Book a Viewing</a>
+      <button class="menu" type="button" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false">☰</button>
     </div>
   </header>
 
-  <!-- About Section -->
-  <section id="about" class="section-light py-5">
-    <div class="container">
-      <h2 class="section-title text-center">About Us</h2>
-      <p class="text-center">
-        Mendrah Homes offers a unique experience to relax and enjoy the beauty of nature. Nestled in the heart of serene landscapes, it's your perfect getaway. We're only 34 km from JKIA and 40 km from Nairobi CBD, offering unmatched convenience and access via the Eastern Bypass. Enjoy nearby amenities including supermarkets, butcheries, hospitals, KU University, KU Referral Hospital, Zetech University, and more.
-      </p>
-    </div>
-  </section>
+  <main>
 
-  <!-- Properties Section -->
-<section id="properties" class="section-dark text-white py-5">
-  <div class="container">
-    <h2 class="section-title text-center">Our Properties</h2>
-    <div class="row">
-      <div class="col-md-4 mb-4">
-        <a href="properties.html" class="card text-decoration-none text-dark">
-          <img src="images/pexels-binyaminmellish-106399.jpg" class="card-img-top" alt="House">
-          <div class="card-body">
-            <h5 class="card-title">5-bedroom Maisonette</h5>
-            <p class="card-text">Modern design with a spacious compound and ample parking space.</p>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Mendrah Homes</p>
+          <h1>Modern living, <em>built with care.</em></h1>
+          <p>Building your dream home with convenience, comfort, and care: calm surroundings, quality finishes and an easy drive to the city.</p>
+          <div class="actions">
+            <a class="btn" href="#properties">View Properties</a>
+            <a class="btn outline" href="#contact">Talk to Us</a>
           </div>
-        </a>
+        </div>
       </div>
+      <span class="scroll" aria-hidden="true">Scroll to explore ↓</span>
+    </section>
 
-      <div class="col-md-4 mb-4">
-        <a href="properties.html" class="card text-decoration-none text-dark">
-          <img src="images/pexels-heyho-8134845.jpg" class="card-img-top" alt="House">
-          <div class="card-body">
-            <h5 class="card-title">2-Bedroom Maisonette</h5>
-            <p class="card-text">Modern design with a spacious compound and ample parking space.</p>
+    <!-- Stats -->
+    <section class="stats" aria-label="Key facts">
+      <div class="container stats-grid">
+        <div class="stat"><strong>34 km</strong><span>From JKIA</span></div>
+        <div class="stat"><strong>40 km</strong><span>To Nairobi CBD</span></div>
+        <div class="stat"><strong>2–5</strong><span>Bedroom layouts</span></div>
+        <div class="stat"><strong>E. Bypass</strong><span>Direct road access</span></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section cream">
+      <div class="container split">
+        <div class="copy">
+          <p class="eyebrow">About Us</p>
+          <h2>A peaceful home, with the city close at hand.</h2>
+          <p>Mendrah Homes offers a unique experience to relax and enjoy the beauty of nature. Nestled in the heart of serene landscapes, it's your perfect getaway.</p>
+          <p>We're only 34 km from JKIA and 40 km from Nairobi CBD, offering unmatched convenience and access via the Eastern Bypass, with everyday amenities just minutes away.</p>
+        </div>
+        <div class="values">
+          <div class="value">
+            <span class="value-icon">01</span>
+            <div>
+              <h3>Shopping</h3>
+              <p>Supermarkets, butcheries and daily essentials nearby.</p>
+            </div>
           </div>
-        </a>
-      </div>
-
-      <div class="col-md-4 mb-4">
-        <a href="properties.html" class="card text-decoration-none text-dark">
-          <img src="images/pexels-heyho-8134845.jpg" class="card-img-top" alt="House">
-          <div class="card-body">
-            <h5 class="card-title">3-Bedroom Maisonette</h5>
-            <p class="card-text">Modern design with a spacious compound and ample parking space.</p>
+          <div class="value">
+            <span class="value-icon">02</span>
+            <div>
+              <h3>Healthcare</h3>
+              <p>Hospitals close by, including KU Referral Hospital.</p>
+            </div>
           </div>
-        </a>
+          <div class="value">
+            <span class="value-icon">03</span>
+            <div>
+              <h3>Education</h3>
+              <p>Kenyatta University, Zetech University and more.</p>
+            </div>
+          </div>
+          <div class="value">
+            <span class="value-icon">04</span>
+            <div>
+              <h3>Access</h3>
+              <p>Quick routes to JKIA and the CBD via the Eastern Bypass.</p>
+            </div>
+          </div>
+        </div>
       </div>
-      <!-- Add more properties as needed -->
-    </div>
-  </div>
-</section>
+    </section>
 
+    <!-- Properties -->
+    <section id="properties" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Our Properties</p>
+            <h2>Homes designed for real life.</h2>
+          </div>
+          <p>Modern designs with spacious compounds and ample parking. Choose the layout that fits your family.</p>
+        </div>
 
-  <!-- Testimonials Section -->
-  <section id="testimonials" class="section-dark text-white py-5">
+        <div class="property-grid">
+          <a class="property" href="#contact">
+            <div class="property-img">
+              <img src="images/pexels-binyaminmellish-106399.jpg" alt="Five-bedroom maisonette exterior" loading="lazy">
+              <span class="tag">Maisonette</span>
+            </div>
+            <div class="property-info">
+              <span class="kicker">5 Bedrooms</span>
+              <h3>5-Bedroom Maisonette</h3>
+              <p>Modern design with a spacious compound and ample parking space.</p>
+              <span class="property-link">Enquire</span>
+            </div>
+          </a>
+
+          <a class="property" href="#contact">
+            <div class="property-img">
+              <img src="images/pexels-photo-13203194.jpeg" alt="Two-bedroom maisonette exterior" loading="lazy">
+              <span class="tag">Maisonette</span>
+            </div>
+            <div class="property-info">
+              <span class="kicker">2 Bedrooms</span>
+              <h3>2-Bedroom Maisonette</h3>
+              <p>Modern design with a spacious compound and ample parking space.</p>
+              <span class="property-link">Enquire</span>
+            </div>
+          </a>
+
+          <a class="property" href="properties.html">
+            <div class="property-img">
+              <img src="images/pexels-heyho-8134845.jpg" alt="Three-bedroom home exterior" loading="lazy">
+              <span class="tag">KES 7.5M</span>
+            </div>
+            <div class="property-info">
+              <span class="kicker">3 Bedrooms</span>
+              <h3>3-Bedroom Maisonette</h3>
+              <p>Modern design with a spacious compound and ample parking space.</p>
+              <span class="property-link">View details</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section dark">
+      <div class="container">
+        <figure class="quote">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote>Mendrah Homes made owning a home simple and beautiful. Highly recommended!</blockquote>
+          <cite>Peter K · Homeowner</cite>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section id="location" class="section cream">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Find Us</p>
+            <h2>Where you'll live.</h2>
+          </div>
+          <p>Quiet surroundings with quick access to the Eastern Bypass, JKIA and Nairobi CBD.</p>
+        </div>
+        <div class="embed">
+          <iframe
+            src="https://www.google.com/maps?q=-1.171136,36.987133&z=15&output=embed"
+            title="Map showing the Mendrah Homes location"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-details">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's find your next home.</h2>
+          <p>Ask about availability, pricing or a site visit. We usually reply within a day.</p>
+
+          <div class="contact-item">
+            <label>Phone</label>
+            <a href="tel:+254726359421">+254 726 359 421</a>
+          </div>
+          <div class="contact-item">
+            <label>WhatsApp</label>
+            <a href="https://wa.me/254726359421" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+          </div>
+          <div class="contact-item">
+            <label>Instagram</label>
+            <a href="https://www.instagram.com/mendrah_projects/" target="_blank" rel="noopener">@mendrah_projects</a>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn" href="tel:+254726359421">Call Us</a>
+            <a class="btn outline-dark" href="https://wa.me/254726359421" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+
+        <form class="form" action="https://formspree.io/f/xkgbjkaz" method="POST">
+          <input type="hidden" name="_subject" value="New enquiry from the Mendrah Homes website">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel">
+            </div>
+            <div class="field full">
+              <label for="email">Email</label>
+              <input id="email" name="_replyto" type="email" autocomplete="email" required>
+            </div>
+            <div class="field full">
+              <label for="interest">Interested in</label>
+              <select id="interest" name="interest">
+                <option>5-Bedroom Maisonette</option>
+                <option>3-Bedroom Maisonette</option>
+                <option>2-Bedroom Maisonette</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="Tell us what you're looking for…"></textarea>
+            </div>
+          </div>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
     <div class="container">
-      <h2 class="section-title text-center">What Our Clients Say</h2>
-      <blockquote class="blockquote text-center">
-        <p class="mb-0">“Mendrah Homes made owning a home simple and beautiful. Highly recommended!”</p>
-        <footer class="blockquote-footer text-white">— Peter K</footer>
-      </blockquote>
-    </div>
-  </section>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home">
+            <span class="brand-mark" aria-hidden="true">M</span>
+            <span class="brand-name">Mendrah <span>Homes</span></span>
+          </a>
+          <p>Modern homes in serene surroundings, 34 km from JKIA and 40 km from Nairobi CBD.</p>
+        </div>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section-light py-5">
-    <div class="container">
-      <h2 class="section-title text-center">Find Us</h2>
-      <div class="map-container text-center">
-        <iframe
-          src="https://www.google.com/maps?q=-1.171136,36.987133&z=15&output=embed"
-          width="100%"
-          height="300"
-          style="border:0; border-radius: 8px;"
-          allowfullscreen=""
-          loading="lazy">
-        </iframe>
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <a href="#about">About</a>
+          <a href="#properties">Properties</a>
+          <a href="#location">Location</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Contact</h4>
+          <a href="tel:+254726359421">+254 726 359 421</a>
+          <a href="https://wa.me/254726359421" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <a href="https://www.instagram.com/mendrah_projects/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            Instagram
+          </a>
+          <a href="https://www.linkedin.com/company/mendrah-projects-ltd/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <span>&copy; <span data-year>2026</span> Mendrah Homes. All rights reserved.</span>
+        <span>Built for modern living.</span>
       </div>
     </div>
-  </section>
+  </footer>
 
-<!-- Footer -->
-<footer class="bg-success text-white pt-4">
-  <div class="container text-center">
-    <p>&copy; 2025 Mendrah Homes. All rights reserved.</p>
-    <div class="d-flex justify-content-center gap-4 my-2">
-      <a href="https://www.instagram.com/mendrah_projects/" class="text-white" target="_blank" aria-label="Facebook">
-        <i class="bi bi-facebook fs-4"></i>
-      </a>
-      <a href="https://www.instagram.com/mendrah_projects/" class="text-white" target="_blank" aria-label="Instagram">
-        <i class="bi bi-instagram fs-4"></i>
-      </a>
-      <a href="https://www.instagram.com/mendrah_projects/" class="text-white" target="_blank" aria-label="Twitter">
-        <i class="bi bi-twitter fs-4"></i>
-      </a>
-      <a href="https://www.linkedin.com/company/mendrah-projects-ltd/" class="text-white" target="_blank" aria-label="LinkedIn">
-        <i class="bi bi-linkedin fs-4"></i>
-      </a>
-    </div>
-  </div>
-</footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
